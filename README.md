@@ -2,6 +2,14 @@
 
 **Road Vision** (Expo / React Native) talks to **EasyRoad API** (FastAPI): road crack detection (YOLO) and traffic sign classification (YOLO crop + PyTorch CNN). Run the backend first, then the mobile app.
 
+## Background
+
+Built by team **NeuroCraft** for **AI for Youth (AI-ENTR4YOUTH)**, a Junior Achievement programme supported by EIT where student teams build AI prototypes and pitch them to a jury. Our team has taken part two years in a row: EasyBus in 2025 and this project, EasyRoad, in 2026.
+
+- **My role:** team lead; I built the Expo / React Native app and the FastAPI backend (63 of 65 commits in this repo).
+- **Models:** two separate pipelines: road damage detection trained on [RDD 2022](https://www.kaggle.com/datasets/aliabdelmenam/rdd-2022), and traffic signs based on GTSRB extended with Ukrainian signs.
+- **Idea:** a phone mounted behind the windscreen spots potholes, cracks and damaged signs in real time and puts them on a shared map with coordinates, so drivers get warnings and road services see what to fix first.
+
 ## Prerequisites
 
 - **Node.js** 20+ (LTS recommended) and npm
